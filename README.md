@@ -1,0 +1,6 @@
+# farinos.github.io
+
+Pagine pubbliche delle app (informative sulla privacy, supporto), servite da GitHub Pages.
+Il codice delle app sta in un repo privato; qui va solo ciò che deve essere raggiungibile da un indirizzo web.
+
+- `patente-nautica/privacy/`: informativa di Patente Nautica Quiz. La fonte è `Apps/patente-nautica/Store/privacy.it.html` nel repo delle app: si modifica lì e si ricopia qui.
