@@ -5,3 +5,4 @@ Il codice delle app sta in un repo privato; qui va solo ciò che deve essere rag
 
 - `patente-nautica/privacy/`: informativa di Patente Nautica Quiz. La fonte è `Apps/patente-nautica/Store/privacy.it.html` nel repo delle app: si modifica lì e si ricopia qui.
 - `patente-nautica/supporto/`: pagina di assistenza (URL di assistenza dello store). La fonte è `Apps/patente-nautica/Store/supporto.it.html` nel repo delle app.
+- `padelista/privacy/` e `padelista/supporto/`: informativa e assistenza di Padelista - Padel Score, in italiano, inglese e spagnolo. La fonte è `docs/legal/` nel repo `Farinos/Padelista`: si modifica lì e si ricopia qui.
